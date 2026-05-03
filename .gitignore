@@ -1,0 +1,21 @@
+# Local install outputs
+backups/
+vendor/
+
+# Dependencies and caches
+node_modules/
+.cache/
+.tmp/
+tmp/
+
+# Logs
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+!.github/
+
+# PowerShell temporary files
+*.tmp
